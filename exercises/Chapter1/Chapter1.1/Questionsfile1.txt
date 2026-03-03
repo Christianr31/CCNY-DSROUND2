@@ -1,0 +1,27 @@
+1. What are two considerations for selecting good subtasks?
+ a) The potential for code reuse. b) The possibility of future changes to the program.
+
+2. What are the elements of a C++ function prototype?
+ A function prototype consists of the return type, name, and parameter list, which are all
+followed by a semicolon.
+
+3.This exercise refers to a function that Jervis has written for you to use.
+The prototype and precondition/postcondition contract are shown at the
+top of the next page.
+
+int date_check(int year, int month, int day);
+//
+ Precondition: The three parameters are a legal year, month, and
+// day of the month.
+//
+Postcondition:
+
+If the given date has been reached on or before today,
+// then the function returns 0. Otherwise, the value returned is the number
+// of days until the given date will occur.
+
+Suppose you call the function date_check(2009, 7, 29). What is the
+return value if today is July 22, 2009? What if today is July 30, 2009?
+What about February 1, 2010?
+
+The return output would be 
